@@ -23,6 +23,7 @@ moeda = pygame.Rect(200, 200, 30, 30)
 inimigo = pygame.Rect(100, 100, 40, 40)
 
 rodando = True
+
 while rodando:
     for evento in pygame.event.get():
         if evento.type == pygame.QUIT:
